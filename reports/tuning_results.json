@@ -1,0 +1,85 @@
+{
+  "split": "stratified 80/20, random_state=42",
+  "baseline_accuracy": 0.7952846463484762,
+  "results": [
+    {
+      "name": "GBT_depth6",
+      "accuracy_05": 0.80448533640023,
+      "params": {
+        "num_trees": 700,
+        "max_depth": 6,
+        "shrinkage": 0.04,
+        "min_examples": 5
+      },
+      "threshold": 0.5550000000000002,
+      "accuracy_tuned_threshold": 0.8125359401955147
+    },
+    {
+      "name": "RF_600",
+      "accuracy_05": 0.7987349051178838,
+      "params": {
+        "num_trees": 600,
+        "max_depth": 20,
+        "min_examples": 3
+      },
+      "threshold": 0.4,
+      "accuracy_tuned_threshold": 0.8113858539390454
+    },
+    {
+      "name": "GBT_depth8",
+      "accuracy_05": 0.8079355951696378,
+      "params": {
+        "num_trees": 700,
+        "max_depth": 8,
+        "shrinkage": 0.03,
+        "min_examples": 8
+      },
+      "threshold": 0.5050000000000001,
+      "accuracy_tuned_threshold": 0.8102357676825762
+    },
+    {
+      "name": "GBT_depth4",
+      "accuracy_05": 0.7981598619896493,
+      "params": {
+        "num_trees": 500,
+        "max_depth": 4,
+        "shrinkage": 0.05,
+        "min_examples": 5
+      },
+      "threshold": 0.405,
+      "accuracy_tuned_threshold": 0.8056354226566993
+    },
+    {
+      "name": "RF_800_depth12",
+      "accuracy_05": 0.7935595169637722,
+      "params": {
+        "num_trees": 800,
+        "max_depth": 12,
+        "min_examples": 5
+      },
+      "threshold": 0.44000000000000006,
+      "accuracy_tuned_threshold": 0.8050603795284647
+    },
+    {
+      "name": "RF_300",
+      "accuracy_05": 0.7952846463484762,
+      "params": {
+        "num_trees": 300,
+        "max_depth": 16,
+        "min_examples": 5
+      },
+      "threshold": 0.4,
+      "accuracy_tuned_threshold": 0.80448533640023
+    },
+    {
+      "name": "GBT_depth6+passenger_group_rule",
+      "accuracy_tuned_threshold": 0.7883841288096607,
+      "threshold": 0.5550000000000002
+    },
+    {
+      "name": "GBT_depth6+surname_rule",
+      "accuracy_tuned_threshold": 0.7717078780908568,
+      "threshold": 0.5550000000000002
+    }
+  ]
+}

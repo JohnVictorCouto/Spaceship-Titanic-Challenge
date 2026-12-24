@@ -1,0 +1,49 @@
+{
+  "model": "YDF Gradient Boosted Trees",
+  "validation_fraction": 0.2,
+  "random_seed": 42,
+  "trees": 999,
+  "max_depth": 6,
+  "shrinkage": 0.04,
+  "classification_threshold": 0.4700000000000001,
+  "accuracy": 0.8079355951696378,
+  "cross_validation_oof_accuracy": 0.8116875647072357,
+  "cross_validation_threshold": 0.4700000000000001,
+  "confusion_matrix_labels_0_1": [
+    [
+      692,
+      171
+    ],
+    [
+      163,
+      713
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.8093567251461988,
+      "recall": 0.8018539976825029,
+      "f1-score": 0.8055878928987195,
+      "support": 863.0
+    },
+    "1": {
+      "precision": 0.8065610859728507,
+      "recall": 0.8139269406392694,
+      "f1-score": 0.8102272727272727,
+      "support": 876.0
+    },
+    "accuracy": 0.8079355951696378,
+    "macro avg": {
+      "precision": 0.8079589055595248,
+      "recall": 0.8078904691608861,
+      "f1-score": 0.807907582812996,
+      "support": 1739.0
+    },
+    "weighted avg": {
+      "precision": 0.8079484560744031,
+      "recall": 0.8079355951696378,
+      "f1-score": 0.807924923795679,
+      "support": 1739.0
+    }
+  }
+}

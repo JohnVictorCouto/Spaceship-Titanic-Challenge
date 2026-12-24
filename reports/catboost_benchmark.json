@@ -1,0 +1,16 @@
+{
+  "model": "CatBoost ensemble",
+  "iterations": 999,
+  "holdout_accuracy": 0.8159861989649224,
+  "holdout_threshold": 0.5150000000000001,
+  "cross_validation_accuracy_0_5": 0.8142191159158572,
+  "cross_validation_best_threshold": 0.5150000000000001,
+  "cross_validation_best_accuracy": 0.815253652363971,
+  "fold_scores": [
+    0.8177113283496262,
+    0.8021851638872916,
+    0.8159861989649224,
+    0.8239355581127733,
+    0.8112773302646721
+  ]
+}
